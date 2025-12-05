@@ -1,0 +1,2 @@
+Línea 1: Proyecto de prueba con rebase.
+Línea 2: Esta es la versión inicial del texto.
