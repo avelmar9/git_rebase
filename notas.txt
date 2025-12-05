@@ -1,2 +1,2 @@
 Línea 1: Proyecto de prueba con rebase.
-Línea 2: Esta es la versión principal del proyecto en desarrollo.
+Línea 2: Texto centrado en el estilo y la presentación.
