@@ -1,2 +1,3 @@
 Línea 1: Proyecto de prueba con rebase.
-Línea 2: Texto centrado en el estilo y la presentación.
+Línea 2: Texto centrado en el estilo y la presentación
+Línea 3: Pendiente revisar posibles mejoras visuales.
